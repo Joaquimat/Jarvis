@@ -41,8 +41,13 @@
              ],
     "sounds":  [
                    {
-                       "path":  "audio/olÃ¡ senhor tudo bem .m4a",
+                       "path":  "audio/olá senhor tudo bem .m4a",
                        "volume":  1.0
+                   },
+                   {
+                       "path":  "audio/AC_DC - Back In Black (Lyrics) - 7clouds Rock (youtube).mp3",
+                       "volume":  0.8,
+                       "durationSeconds":  10
                    }
                ],
     "shutdownSounds":  [

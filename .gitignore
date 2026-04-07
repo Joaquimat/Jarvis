@@ -1,0 +1,44 @@
+# Maven build output
+target/
+
+# Arquivos de runtime gerados pelo Jarvis
+jarvis.pid
+*.pid
+error.txt
+output.txt
+
+# Logs
+*.log
+jarvis-debug.log
+
+# Arquivos temporários de áudio gerados pelo TTS
+jarvis_p_*.wav
+jarvis_g_*.mp3
+jarvis_az_*.wav
+jarvis_e_*.mp3
+jarvis_sd_*.vbs
+
+# Modelo de reconhecimento de voz (baixar via scripts\baixar-modelo.bat)
+model-pt/
+
+# Motor de voz Piper (baixar via scripts\baixar-piper.bat)
+piper/
+
+# Bibliotecas nativas VOSK (binários grandes — distribuir separadamente)
+libs/
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IDE - Eclipse / VSCode
+.classpath
+.project
+.settings/
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini

@@ -1,0 +1,54 @@
+﻿{
+    "activationPhrase":  "acorda crianca papai chegou",
+    "alternativePhrases":  [
+                               "acorda crianÃ§as papai chegou",
+                               "quando a crianÃ§a chegou",
+                               "quando a crianÃ§a para chegou",
+                               "a guarda papai chegou",
+                               "a corda crianÃ§a",
+                               "a quando a crianÃ§a",
+                               "quando a crianÃ§a",
+                               "quando crianÃ§a",
+                               "quando chegou"
+                           ],
+    "shutdownPhrase":  "hora de descansar meu fi",
+    "shutdownAlternativePhrases":  [
+                                       "hora de descansar meu filho",
+                                       "hora de descansar meu fio",
+                                       "hora de descansar meu vi",
+                                       "hora descansar meu fi",
+                                       "hora de descanso meu fi",
+                                       "hora de descanso meu filho",
+                                       "hora de descanso",
+                                       "descansar meu fi",
+                                       "descansar meu filho"
+                                   ],
+    "voiceName":  "Microsoft David Desktop",
+    "voiceRate":  1,
+    "ttsEngine":  "piper",
+    "piperPath":  "piper\\piper.exe",
+    "piperModel":  "piper\\pt_BR-faber-medium.onnx",
+    "edgeTtsVoice":  "pt-BR-AntonioNeural",
+    "azureKey":  "",
+    "azureRegion":  "brazilsouth",
+    "azureVoice":  "pt-BR-AntonioNeural",
+    "modelPath":  "model-pt",
+    "apps":  [
+                 "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+             ],
+    "urls":  [
+
+             ],
+    "sounds":  [
+                   {
+                       "path":  "audio/olÃ¡ senhor tudo bem .m4a",
+                       "volume":  1.0
+                   }
+               ],
+    "shutdownSounds":  [
+                           {
+                               "path":  "audio/bom descanso senhor .m4a",
+                               "volume":  1.0
+                           }
+                       ]
+}
